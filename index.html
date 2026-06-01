@@ -1,0 +1,1016 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Strategic Networking · MBA Elective · Reflections from three days with Professor Anne ter Wal</title>
+<meta name="description" content="Reflections from the MBA Strategic Networking elective at Imperial College Business School: what three days of lectures, exercises and guest speakers changed about how I think about my own network, and what it means for my work at Laerdal." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #eaf1f8;
+    --ink: #0f1e30;
+    --muted: #4f6479;
+    --rule: #d3e0ec;
+    --accent: #003e74;
+    --accent-soft: #d6e4f1;
+    --accent-warm: #b87333;
+    --paper: #ffffff;
+    --shadow: 0 1px 2px rgba(0, 30, 70, .05), 0 8px 24px rgba(0, 30, 70, .08);
+    --shadow-lift: 0 4px 8px rgba(0, 30, 70, .08), 0 20px 40px rgba(0, 30, 70, .12);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img { max-width: 100%; display: block; }
+
+  /* ---------- NAV ---------- */
+  .nav {
+    position: sticky;
+    top: 0;
+    background: rgba(234, 241, 248, 0.82);
+    backdrop-filter: saturate(180%) blur(14px);
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
+    border-bottom: 1px solid var(--rule);
+    z-index: 50;
+    transition: box-shadow .3s ease;
+  }
+  .nav.scrolled { box-shadow: 0 4px 20px rgba(0, 30, 70, .06); }
+  .nav-links a { position: relative; }
+  .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -6px;
+    height: 1px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .3s cubic-bezier(.2,.8,.2,1);
+  }
+  .nav-links a:hover::after { transform: scaleX(1); }
+  .nav-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 14px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .brand {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 600;
+    font-size: 18px;
+    letter-spacing: -0.01em;
+  }
+  .brand .dot { color: var(--accent); }
+  .nav-links {
+    display: flex;
+    gap: 28px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .nav-links a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .2s ease;
+  }
+  .nav-links a:hover { color: var(--ink); }
+  @media (max-width: 720px) { .nav-links { display: none; } }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 80px 28px 60px;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 24px;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--accent);
+  }
+  h1 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(40px, 6vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    margin: 0 0 28px;
+    max-width: 900px;
+  }
+  h1 em {
+    font-style: italic;
+    color: var(--accent);
+    font-weight: 400;
+  }
+  .lede {
+    font-size: 20px;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 720px;
+    margin: 0 0 36px;
+  }
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .meta span strong {
+    color: var(--ink);
+    font-weight: 600;
+    margin-right: 6px;
+  }
+
+  /* ---------- HERO IMAGE ---------- */
+  .hero-image {
+    max-width: 980px;
+    margin: 0 auto 80px;
+    padding: 0 28px;
+  }
+  .hero-image figure {
+    margin: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    background: var(--accent-soft);
+    aspect-ratio: 16 / 9;
+    transition: box-shadow .5s ease;
+  }
+  .hero-image figure:hover { box-shadow: var(--shadow-lift); }
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1.2s cubic-bezier(.2,.8,.2,1);
+  }
+  .hero-image figure:hover img { transform: scale(1.04); }
+
+  /* ---------- ARTICLE ---------- */
+  .article {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+  .article p { margin: 0 0 22px; }
+  .article p.first::first-letter {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 64px;
+    line-height: 0.9;
+    float: left;
+    padding: 6px 12px 0 0;
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  /* ---------- PULL QUOTE ---------- */
+  .pullquote {
+    margin: 48px -40px;
+    padding: 32px 40px;
+    border-left: 3px solid var(--accent);
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-size: 24px;
+    line-height: 1.4;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+  @media (max-width: 720px) {
+    .pullquote { margin: 36px 0; padding: 20px 0 20px 24px; font-size: 20px; }
+  }
+
+  /* ---------- FIGURE ---------- */
+  figure.inline {
+    margin: 32px auto;
+    max-width: 560px;
+  }
+  figure.inline .frame {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    background: var(--accent-soft);
+    transition: box-shadow .4s ease, transform .4s ease;
+  }
+  figure.inline:hover .frame {
+    box-shadow: var(--shadow-lift);
+    transform: translateY(-3px);
+  }
+  figure.inline img {
+    width: 100%;
+    display: block;
+    transition: transform .8s cubic-bezier(.2,.8,.2,1);
+  }
+  figure.inline:hover img { transform: scale(1.04); }
+  figure.inline figcaption {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+    font-style: italic;
+  }
+
+  /* ---------- DUO IMAGE ---------- */
+  .duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 32px auto;
+    max-width: 720px;
+  }
+  .duo .frame {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    aspect-ratio: 4 / 3;
+    background: var(--accent-soft);
+    transition: box-shadow .4s ease, transform .4s ease;
+  }
+  .duo .frame:hover {
+    box-shadow: var(--shadow-lift);
+    transform: translateY(-3px);
+  }
+  .duo .frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .8s cubic-bezier(.2,.8,.2,1);
+  }
+  .duo .frame:hover img { transform: scale(1.05); }
+  @media (max-width: 560px) {
+    .duo { grid-template-columns: 1fr; }
+  }
+
+  /* ---------- LEARNINGS SECTION ---------- */
+  .learnings {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+  .learnings > h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 500;
+    font-size: 34px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 60px auto 20px;
+    max-width: 720px;
+  }
+  .learnings > .section-lede {
+    max-width: 720px;
+    margin: 0 auto 36px;
+    color: var(--muted);
+    font-size: 17px;
+  }
+
+  /* ---------- DAY CARD ---------- */
+  .day-card {
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 48px 64px;
+    margin: 28px 0;
+    box-shadow: 0 1px 2px rgba(0, 30, 70, .03);
+    transition: transform .4s cubic-bezier(.2,.8,.2,1), box-shadow .4s ease, border-color .4s ease;
+  }
+  .day-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lift);
+    border-color: var(--accent-soft);
+  }
+  .day-card > h3,
+  .day-card > h4,
+  .day-card > p,
+  .day-card > .insights,
+  .day-card > .reflection,
+  .day-card > .guest-card,
+  .day-card > figure.inline,
+  .day-card > .duo {
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .day-card > h3 {
+    margin: 0 auto 24px;
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .day-card > h3 .day {
+    display: block;
+    font-family: 'Fraunces', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--accent-warm);
+    margin-bottom: 8px;
+  }
+  .day-card > h3 .day::before {
+    content: "";
+  }
+  .day-card > p { margin-top: 0; margin-bottom: 20px; }
+  @media (max-width: 720px) {
+    .day-card { padding: 32px 24px; }
+    .day-card > h3 { font-size: 24px; }
+  }
+
+  /* ---------- INSIGHT CHIPS ---------- */
+  .insights {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 8px auto 28px;
+  }
+  .insight {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    gap: 16px;
+    padding: 14px 18px;
+    background: linear-gradient(135deg, var(--accent-soft) 0%, #f0f6fb 100%);
+    border-radius: 6px;
+    align-items: start;
+  }
+  .insight .num {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 22px;
+    line-height: 1;
+    color: var(--accent);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+  .insight .num small {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 2px;
+    opacity: .75;
+  }
+  .insight .body {
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  .insight .body strong {
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  /* ---------- REFLECTION BLOCK ---------- */
+  .reflection {
+    margin-top: 28px;
+    padding: 26px 30px;
+    background: #fbf7f1;
+    border-radius: 8px;
+    border-left: 3px solid var(--accent-warm);
+  }
+  .reflection h5 {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--accent-warm);
+    font-weight: 600;
+    margin: 0 0 14px;
+  }
+  .reflection p { margin: 0 0 14px; font-size: 16px; }
+  .reflection p:last-child { margin-bottom: 0; }
+  @media (max-width: 720px) {
+    .reflection { padding: 22px 20px; }
+  }
+
+  /* ---------- GUEST CARD ---------- */
+  .guest-card {
+    background: var(--paper);
+    border: 1px dashed var(--accent-soft);
+    border-radius: 8px;
+    padding: 28px 32px;
+    margin: 24px auto;
+  }
+  .guest-card .tag {
+    display: inline-block;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .guest-card h4 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.25;
+    margin: 0 0 10px;
+  }
+  .guest-card .by {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0 0 14px;
+    font-style: italic;
+  }
+  .guest-card p {
+    margin: 0 0 12px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .guest-card p:last-child { margin-bottom: 0; }
+  @media (max-width: 720px) { .guest-card { padding: 22px 20px; } }
+
+  /* ---------- GALLERY (Beyond Class) ---------- */
+  .gallery-section {
+    max-width: 1000px;
+    margin: 80px auto 0;
+    padding: 0 28px;
+  }
+  .gallery-head {
+    text-align: center;
+    margin-bottom: 36px;
+  }
+  .gallery-head h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 500;
+    font-size: 34px;
+    letter-spacing: -0.02em;
+    margin: 0 0 10px;
+  }
+  .gallery-head p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 16px;
+  }
+  .gallery-duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .gallery-duo figure {
+    margin: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    aspect-ratio: 4 / 3;
+    background: var(--accent-soft);
+    transition: box-shadow .4s ease, transform .4s ease;
+  }
+  .gallery-duo figure:hover {
+    box-shadow: var(--shadow-lift);
+    transform: translateY(-3px);
+  }
+  .gallery-duo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .8s cubic-bezier(.2,.8,.2,1);
+  }
+  .gallery-duo figure:hover img { transform: scale(1.05); }
+  @media (max-width: 560px) {
+    .gallery-duo { grid-template-columns: 1fr; }
+  }
+
+  /* ---------- CLOSING ---------- */
+  .closing {
+    max-width: 720px;
+    margin: 80px auto 0;
+    padding: 0 28px;
+    text-align: center;
+  }
+  .closing h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin: 0 0 24px;
+  }
+  .closing p {
+    color: var(--muted);
+    font-size: 17px;
+  }
+
+  /* ---------- EMAIL CTA ---------- */
+  .email-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 32px;
+    padding: 16px 28px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 999px;
+    text-decoration: none;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    box-shadow: 0 4px 16px rgba(0, 62, 116, 0.25);
+    transition: transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s ease, background-color .3s ease;
+  }
+  .email-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(0, 62, 116, 0.35);
+    background: #002c54;
+  }
+  .email-cta-arrow { transition: transform .3s cubic-bezier(.2,.8,.2,1); display: inline-block; }
+  .email-cta:hover .email-cta-arrow { transform: translateX(4px); }
+
+  /* ---------- SCROLL REVEAL ---------- */
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .7s cubic-bezier(.2,.8,.2,1), transform .7s cubic-bezier(.2,.8,.2,1);
+    }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    margin-top: 80px;
+    padding: 40px 28px;
+    border-top: 1px solid var(--rule);
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  footer .divider {
+    width: 40px;
+    height: 1px;
+    background: var(--rule);
+    margin: 0 auto 20px;
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="brand">Strategic Networking <span class="dot">·</span> MBA Elective</div>
+    <div class="nav-links">
+      <a href="#story">Story</a>
+      <a href="#day1">Day 1</a>
+      <a href="#day2">Day 2</a>
+      <a href="#day3">Day 3</a>
+      <a href="#beyond">Beyond Class</a>
+      <a href="#reflection">Closing</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">MBA Elective · Imperial College Business School · 2025</div>
+  <h1>What three days of <em>Strategic Networking</em> taught me, and what it means for Laerdal.</h1>
+  <p class="lede">
+    Reflections from an MBA elective with Professor Anne ter Wal on how the way we build and mobilise networks
+    shapes whether new ideas live or die inside an organisation.
+  </p>
+  <div class="meta">
+    <span><strong>Author</strong>Yuanzhen Cai</span>
+    <span><strong>Programme</strong>Imperial College London · MBA</span>
+    <span><strong>Course</strong>Strategic Networking</span>
+    <span><strong>Instructor</strong>Prof. Anne ter Wal</span>
+  </div>
+</header>
+
+<div class="hero-image">
+  <figure><img src="images/Group photo.JPG" alt="Cohort group photo, Strategic Networking elective" /></figure>
+</div>
+
+<article class="article" id="story">
+  <p class="first">
+    Before this course, I'd have said I was a friendly person with a lot of contacts. After it, I realise I was
+    confusing <em>lots of contacts</em> with a <em>strategy</em>. The course's argument is simple: ideas that depart
+    from the status quo rarely survive on merit alone. They survive on the network that carries them through
+    four stages: <strong>Inception, Iteration, Integration, Influence</strong>. What follows is what each day taught
+    me, and what I think it means for the way we work at Laerdal.
+  </p>
+</article>
+
+<section class="learnings" id="learnings">
+
+  <!-- ============ DAY 1 ============ -->
+  <section class="day-card" id="day1">
+    <h3><span class="day">Day 1</span>Inception · Where deviant ideas come from</h3>
+
+    <h4>The networking game</h4>
+    <p>
+      We started Day 1 with a networking game. Each of us submitted two "fun facts" about ourselves: things that
+      should be specific to us, but invisible from how we look or where we're from (no "I'm from Shanghai," no
+      "I'm a designer"). The tool then handed each of us a stranger's two facts and asked us to find that person in
+      the room. Every conversation had to open with an icebreaker question first.
+    </p>
+    <p>
+      It sounds trivial. It wasn't. We all talked to a lot of people, asking around, swapping facts, comparing notes.
+      Only when the game was over and we mapped how we had actually found our targets did the pattern become obvious:
+      most of the successful matches in the room had come from someone introducing someone else. Referrals had been
+      quietly doing most of the work the whole time, even when we thought we were doing the searching ourselves. And
+      I noticed something about myself in the process. I really enjoy giving referrals. Connecting two people who
+      probably wouldn't have met without me felt unexpectedly satisfying, even when there was nothing in it for me.
+    </p>
+
+    <div class="insights">
+      <div class="insight">
+        <div class="num"><small>Insight</small>01</div>
+        <div class="body"><strong>Existing connections and conversations are a powerful referral mechanism.</strong> The useful introductions don't start cold; they start from a chat that was already happening.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>02</div>
+        <div class="body"><strong>Transactive memory, knowing who knows what, is the quiet foundation of everything else.</strong> It's built by shared work and shared space, long before you ever need it.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>03</div>
+        <div class="body"><strong>Advice-seeking is a balance between being goal-directed and embracing serendipity.</strong> Too much of either fails: pure goal-direction narrows your inputs; pure serendipity drowns you in them.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>04</div>
+        <div class="body"><strong>Advice-seeking is prone to bias: proximity, similarity, familiarity, availability.</strong> You ask the people you've already asked, about things you've already discussed.</div>
+      </div>
+    </div>
+
+    <h4>Catalytic networking: close-knit, but diverse</h4>
+    <p>
+      The day's central concept, from Ter Wal and McEvily, was <em>catalytic networking</em>: deliberately embedding
+      yourself in close-knit but internally diverse communities. The research evidence is clean. The networks most
+      likely to produce successful new ventures are either <em>open-specialised</em> (reaching out to pockets of
+      specialists outside your dense cluster) or <em>closed-diverse</em> (bringing diverse people into a trusted
+      circle). The two failure modes mirror each other: closed-specialised echo chambers, and open-diverse novelty
+      overload.
+    </p>
+
+    <div class="insights">
+      <div class="insight">
+        <div class="num"><small>Insight</small>06</div>
+        <div class="body"><strong>Exposure to diverse people fuels innovation, but too much novelty without common ground is just noise.</strong> Beware the novelty overload trap.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>07</div>
+        <div class="body"><strong>Reaching out to pockets of specialists outside your current network</strong> is an effective way to broaden exposure without losing the cohesion that makes inputs usable.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>08</div>
+        <div class="body"><strong>Catalytic networking</strong>, close-knit but diverse communities, is how you earn a "vision advantage" for spotting deviant ideas.</div>
+      </div>
+    </div>
+
+    <div class="guest-card">
+      <div class="tag">Guest Research-in-Focus</div>
+      <h4>Self-affirmation and network behaviour: women entrepreneurs in Kazakhstan</h4>
+      <p class="by">Madina Nurguzhina (Imperial), with Anne ter Wal, Michelle Rogan (Oxford) and HeeJung Jung (McGill).</p>
+      <p>
+        A randomised field experiment with 427 women entrepreneurs. The treatment was disarmingly simple: five minutes
+        spent affirming the values most important to you, then writing down your networking goals. That single
+        exercise raised actual outreach to high-status contacts over the next sixteen months. The barrier women
+        entrepreneurs hit isn't motivation or opportunity; it's stereotype threat, the quiet sense that "this isn't
+        really for me." Affirming your own values demonstrably moves it.
+      </p>
+      <p>
+        Madina's research caught me a little off-guard, because I see this pattern very clearly in myself. I'm not
+        particularly good at reaching out to high-status people. I tell myself I don't want to look like I'm climbing,
+        or that I shouldn't take up their time. What the research suggests is that this isn't a personality fact about
+        me. It's a habit, and a fairly common one, that a small affirmation exercise can actually shift.
+      </p>
+    </div>
+
+    <div class="duo">
+      <div class="frame"><img src="images/Day1-2.jpg" alt="Day 1, networking game in session" /></div>
+      <div class="frame"><img src="images/Day1-1.jpg" alt="Day 1, class discussion" /></div>
+    </div>
+
+    <div class="reflection">
+      <h5>Self-reflection · for Laerdal</h5>
+      <p>
+        Two things follow for Laerdal. First, the <strong>power of referrals</strong>. If existing conversations are
+        the most practical channel for new ideas and new people to travel, then we should make those conversations
+        easier to have. The cross-silo work I keep wanting to see (R&amp;D talking more to commercial, Norway talking
+        more to Asia and the US, Global Health connected to the rest of the business) rarely fails because the topic
+        is uninteresting. It fails because no one introduced anyone. Being the person who deliberately makes
+        introductions is genuinely high-leverage, and (it turns out) something I enjoy doing.
+      </p>
+      <p>
+        Second, the <strong>bias problem</strong>. My Imperial Network Diagnostic showed exactly the trap the course
+        warned about: a dense cluster of people who do the same job as me, in the same function, in the same country.
+        That's how networks default if you don't actively work against them. Breaking out doesn't mean going to more
+        events. It means asking, before any decision, "who am I <em>not</em> asking?", and pairing across functions
+        on purpose.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ DAY 2 ============ -->
+  <section class="day-card" id="day2">
+    <h3><span class="day">Day 2</span>Iteration &amp; Integration · From the gist of an idea to a proposition the world can hold</h3>
+
+    <p>
+      Day 2 dealt with the awkward middle of an idea's life, when it has stopped being a feeling but isn't yet
+      anything concrete. At that stage, the most creative idea and the silliest one often look the same from the
+      outside. So who you expose the idea to, in what order, and how generously you behave with other people's
+      half-finished ideas, matters more than any single conversation.
+    </p>
+
+    <h4>The reciprocity ring</h4>
+    <p>
+      The exercise that stayed with me longest. Everyone made one SMART help request, and the room responded with
+      resources or with contacts who had the resource. Within twenty minutes the room was satisfying absurdly
+      improbable asks: specific introductions, very particular bits of expertise, practical favours. The point wasn't
+      the asks themselves; it was how quickly people became comfortable making them.
+    </p>
+
+    <figure class="inline">
+      <div class="frame"><img src="images/Day2-The reciprocity ring.jpg" alt="The reciprocity ring exercise in session" /></div>
+      <figcaption>The reciprocity ring, Day 2.</figcaption>
+    </figure>
+
+    <div class="insights">
+      <div class="insight">
+        <div class="num"><small>Insight</small>11</div>
+        <div class="body"><strong>Cognitive network activation is biased by associative clustering.</strong> Under pressure, you remember the same trusted few. The names that come to mind are not always the names that should.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>12</div>
+        <div class="body"><strong>Staying salient in the minds of others</strong> requires thinking about where to be visible and keeping regular contact, well before you need them.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>13</div>
+        <div class="body"><strong>Generalised reciprocity:</strong> be generous helping others <em>and</em> make your own needs known. The two are inseparable.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>14</div>
+        <div class="body"><strong>Broadcasting help requests</strong> to a wide group or across different social worlds is how you leverage the strength of weak ties.</div>
+      </div>
+    </div>
+
+    <h4>Inside-out sequencing, and the two traps</h4>
+    <p>
+      The afternoon's analytical centrepiece was Ter Wal's research on whether to refine an idea inside a small
+      trusted circle first (<em>inside-out</em>) or expose it broadly from the start. The data is clear: inside-out
+      wins, especially in less supportive environments. Two failure modes mirror each other. The <em>isolation
+      trap</em> (clinging too long to an idea inside your own head), and the <em>eagerness trap</em> (broadcasting
+      too early, before the idea can defend itself). The integration step usually requires a sparring partner:
+      someone with a different vantage point who can reach independently into your sceptics' world.
+    </p>
+
+    <div class="insights">
+      <div class="insight">
+        <div class="num"><small>Insight</small>15</div>
+        <div class="body"><strong>Beware the isolation trap.</strong> Keeping an idea in your own head for too long leads to sceptical reactions later, when you finally surface it half-finished but emotionally over-attached.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>16</div>
+        <div class="body"><strong>Beware the eagerness trap.</strong> Sharing too early, beyond a circle of close confidants, exposes the idea to outside criticism before it can stand up to it.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>17</div>
+        <div class="body"><strong>Sequence inside-out:</strong> stress-test with the inner circle first, bolster the idea with their feedback, then vet with outsiders.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>21</div>
+        <div class="body"><strong>There is no one-size-fits-all recipe for networking.</strong> Personality and attitudes play a considerable role in what will actually work for you.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>22</div>
+        <div class="body"><strong>Shaping your networking opportunity space</strong> is about managing how to be visible, and signalling whether you are approachable.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>23</div>
+        <div class="body"><strong>Stereotype threat may discourage agentic networking, but affirming your values can help overcome it.</strong></div>
+      </div>
+    </div>
+
+    <div class="guest-card">
+      <div class="tag">Guest Lecture</div>
+      <h4>What can first-time founders teach us about networking?</h4>
+      <p class="by">Dr Lisa Portz, Founder &amp; MD of ZebraFarm, visiting lecturer at Imperial.</p>
+      <p>
+        Lisa's ethnographic work inside startup accelerators reframed what first-time founders are really learning
+        there. Not tactics, but the <em>norms, vocabulary and narrative</em> of a world they didn't previously
+        belong to. What counts as "traction," what a pitch should contain, why "help-first" is the local currency.
+        The accelerator's deepest function is integration: discovering the new world, breaking your existing
+        narrative down, and rebuilding it in a form the new world recognises.
+      </p>
+      <p>
+        It generalises. Any time you enter a room that wasn't built for you (a new industry, function, seniority
+        level or country), there is narrative reconstruction work to do before the substance of what you say can
+        actually land.
+      </p>
+    </div>
+
+    <div class="duo">
+      <div class="frame"><img src="images/Day2-2.jpg" alt="Day 2, class discussion" /></div>
+      <div class="frame"><img src="images/Day2-1.jpg" alt="Day 2, group exercise" /></div>
+    </div>
+
+    <div class="reflection">
+      <h5>Self-reflection · for Laerdal</h5>
+      <p>
+        What hit me hardest on Day 2 was actually a quieter thing about myself. I often don't like bothering other
+        people. I assume leaders are busy and that I shouldn't take up their time, so I try to solve things on my own
+        first and only escalate when I'm stuck. The reciprocity ring made me realise how lopsided that is. People are
+        usually willing to help, and a short conversation with a senior leader often gives me more useful context
+        than an hour of solo digging. The conversations are two-way: they get information too, and they tend to enjoy
+        being asked. Treating asks as imposition was a story I'd been telling myself; the room didn't actually agree
+        with it.
+      </p>
+      <p>
+        For Laerdal, this points at something quietly important: building stronger <strong>reciprocity loops</strong>
+        across functions and across levels. Not as a ritual, and not as a programme. Just by lowering the cultural cost
+        of asking, and making it normal for people to ask up, down and sideways. The faster help moves through an
+        organisation, the cheaper it gets to find the right person, and the easier it becomes to push a new idea
+        through the inside-out sequence the course recommends: refine it with two or three trusted challengers
+        before it ever reaches a stage-gate.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ DAY 3 ============ -->
+  <section class="day-card" id="day3">
+    <h3><span class="day">Day 3</span>Influence · Carrying an idea through a room you do not control</h3>
+
+    <p>
+      Day 3 was almost entirely the INSEAD <em>Networking and Influence Simulation</em>. In teams of three, we played
+      a manager inside a fictional global firm trying to mobilise an executive committee around an environmental
+      initiative, with a limited budget, a limited clock, twenty-two senior executives to convert, and a single CEO
+      whose "yes" we ultimately needed.
+    </p>
+
+    <h4>Winning the simulation</h4>
+    <p>
+      Our team was one of only a few out of ten that actually got the CEO's agreement. We didn't try to convert
+      everyone. We picked two or three executives we judged most likely to be persuaded early <em>and</em> well-connected
+      to the rest, spent disproportionate time turning them into <strong>champions</strong>, and then let them carry
+      the idea into rooms we weren't in. By the time we reached the harder sceptics, the idea had already been heard
+      from someone they trusted. Status-by-association, chain referral and inside-out sequencing stopped being
+      concepts on slides; they became the literal tactics that won the game.
+    </p>
+
+    <figure class="inline">
+      <div class="frame"><img src="images/Day 3.jpg" alt="Day 3, debrief of the influence simulation" /></div>
+      <figcaption>Day 3, debriefing the INSEAD influence simulation.</figcaption>
+    </figure>
+
+    <p>
+      The other thing the day clarified was the <em>shape</em> of how people change their minds. Innovators are
+      roughly 2% of any room. The other 98% (early adopters, early majority, late majority, resistors) each need
+      a different conversation, sequenced differently. Support isn't a yes/no; it's a curve.
+    </p>
+
+    <div class="insights">
+      <div class="insight">
+        <div class="num"><small>Insight</small>09</div>
+        <div class="body"><strong>Chain referral, status-by-association and invoking scarcity</strong> aren't tricks. They're how reputational signals actually travel. Champions persuade more than slides do.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>10</div>
+        <div class="body"><strong>Power and influence are built by investing time in connections</strong>, with strategic intent, balanced with serendipitous opportunities.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>19</div>
+        <div class="body"><strong>Trustworthy, predictable, consistent behaviour reduces the cost of maintaining ties.</strong> Every kept commitment lowers the maintenance cost of the relationship.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>20</div>
+        <div class="body"><strong>The art of referral is judging that both parties benefit.</strong> A good introduction isn't generosity. It's reputational risk management on behalf of three people at once.</div>
+      </div>
+      <div class="insight">
+        <div class="num"><small>Insight</small>24</div>
+        <div class="body"><strong>Entering unfamiliar environments often requires aligning with their narrative expectations.</strong> Familiar with a useful twist, not completely new.</div>
+      </div>
+    </div>
+
+    <div class="reflection">
+      <h5>Self-reflection · for Laerdal</h5>
+      <p>
+        Up to now, almost every idea I've actively pushed has lived inside my own team. That turns out to be much
+        easier than I'd realised. Within a team you have shared context, shared trust, and the politics is informal
+        enough that a good argument mostly wins. The simulation forced me to feel how different it is at the company
+        level: senior people are busy, their attention is scarce, and the same idea has to land differently for a
+        dozen different audiences who don't share your context.
+      </p>
+      <p>
+        I came out of Day 3 with a much more honest respect for how much patient, sequenced work it takes to land a
+        real change at the top of a company, and a clearer sense of why I have under-delivered on this in the past.
+        The lesson I'm taking into Laerdal is simple: don't try to convince everyone. Find one or two well-connected
+        people who are likely to agree early, invest in turning them into champions, and let them carry the idea into
+        the rooms I'm not in.
+      </p>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============ BEYOND CLASS ============ -->
+<section class="gallery-section" id="beyond">
+  <div class="gallery-head">
+    <h2>Beyond class</h2>
+    <p>Dinner with the cohort, bonding outside the classroom, and networking put into practice.</p>
+  </div>
+  <div class="gallery-duo">
+    <figure><img src="images/Beyond class1.JPG" alt="Beyond class, with the cohort" /></figure>
+    <figure><img src="images/Beyond class2.jpg" alt="Beyond class, with the cohort" /></figure>
+  </div>
+</section>
+
+<!-- ============ CLOSING ============ -->
+<section class="closing" id="reflection">
+  <h2>The biggest shift: from networking outside the company to networking inside it.</h2>
+  <p>
+    Honestly, I used to dislike internal networking. I kept most of my network <em>outside</em> the company: among
+    friends, ex-colleagues, peers in other industries. It felt cleaner, less political, more like real friendship.
+    What changed over three days is that I started to see how limited that was. If I actually want to push an idea,
+    drive a change, or have any kind of leadership effect inside Laerdal, my internal network is the lever, not a
+    nice-to-have.
+  </p>
+  <p>
+    Finding a champion at the right level, building the kind of reciprocity that makes asking cheap, and behaving
+    consistently enough that people trust me to carry things. None of these are extras around the "real" work. They
+    <em>are</em> the work, and they are how change actually happens in an organisation like ours.
+  </p>
+  <p style="margin-top: 24px;">
+    Happy to share slides, readings, or compare notes on how any of this applies to a current Laerdal project.
+  </p>
+
+  <a class="email-cta" href="mailto:yuanzhen.cai@laerdal.com">
+    <span aria-hidden="true">✉</span>
+    <span>yuanzhen.cai@laerdal.com</span>
+    <span class="email-cta-arrow" aria-hidden="true">→</span>
+  </a>
+</section>
+
+<footer>
+  <div class="divider"></div>
+  <div>Yuanzhen Cai · Imperial College London MBA</div>
+  <div style="margin-top: 6px;">Strategic Networking · Prof. Anne ter Wal</div>
+</footer>
+
+<script>
+  (function () {
+    const motionOK = window.matchMedia('(prefers-reduced-motion: no-preference)').matches;
+
+    if (motionOK && 'IntersectionObserver' in window) {
+      const revealTargets = document.querySelectorAll(
+        'figure, .day-card, .pullquote, .closing h2, .closing p, .email-cta, .learnings > h2, .learnings > .section-lede, .guest-card, .reflection, .insight, .duo .frame, .gallery-head, .gallery-duo figure'
+      );
+      revealTargets.forEach(el => el.classList.add('reveal'));
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+      revealTargets.forEach(el => io.observe(el));
+    }
+
+    const nav = document.querySelector('.nav');
+    if (nav) {
+      const onScroll = () => {
+        if (window.scrollY > 12) nav.classList.add('scrolled');
+        else nav.classList.remove('scrolled');
+      };
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+  })();
+</script>
+</body>
+</html>
